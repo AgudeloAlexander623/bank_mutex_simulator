@@ -1,0 +1,1 @@
+Arquitectura en capas: dominio, aplicacion, infraestructura y presentacion; compara banco sin lock vs mutex con hilos y metricas.

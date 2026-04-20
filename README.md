@@ -1,4 +1,4 @@
-# Simulador de sincronización con Mutex
+# Simulador Mutex Bancario
 
 Este proyecto implementa una simulación de concurrencia sobre una cuenta bancaria compartida para mostrar la diferencia entre trabajar **sin protección** y hacerlo **con exclusión mutua (`mutex`)**.
 

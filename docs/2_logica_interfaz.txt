@@ -1,0 +1,1 @@
+La GUI inicia la simulacion en background, bloquea el boton, actualiza estado/tarjetas y vuelca el reporte sin congelarse.

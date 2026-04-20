@@ -1,0 +1,1 @@
+UI en Tkinter: layout modular, tarjetas metricas, panel scrolled, estilos ttk, hilo secundario y fallback a consola.
