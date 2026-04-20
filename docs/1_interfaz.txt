@@ -1,1 +1,24 @@
-UI en Tkinter: layout modular, tarjetas metricas, panel scrolled, estilos ttk, hilo secundario y fallback a consola.
+Interfaz gráfica en Tkinter con diseño modular y experiencia clara para el usuario.
+
+- La ventana principal funciona como controlador visual 
+- de la simulación bancaria.
+
+- Los resultados se presentan en tarjetas informativas que 
+- muestran saldo inicial, saldo final, saldo esperado y diferencia.
+
+- Incluye un panel de texto desplazable para ver el historial detallado de 
+- operaciones y mensajes de estado.
+
+- Usa estilos `ttk` para mantener una presentación uniforme y 
+- moderna sin depender de librerías externas.
+
+- La animación y ejecución de la simulación se realiza en un hilo 
+- secundario, de modo que la ventana no se 
+- congela mientras se ejecutan los cálculos.
+
+- Si Tkinter no está disponible, la aplicación puede ejecutarse en modo consola, 
+- lo que provee un fallback funcional.
+
+Esta documentación describe cómo la capa de presentación separa 
+la lógica del negocio de la UI, permitiendo ver claramente 
+la diferencia entre el modo protegido con mutex y el modo sin protección.

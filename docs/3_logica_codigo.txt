@@ -1,1 +1,32 @@
-Arquitectura en capas: dominio, aplicacion, infraestructura y presentacion; compara banco sin lock vs mutex con hilos y metricas.
+Este documento describe la estructura del código en `main.py`, cómo se organizan las capas y cómo se evidencia el comportamiento de la concurrencia con y sin protección.
+
+- El proyecto usa una arquitectura en capas claramente diferenciada:
+  - **Dominio**: define las entidades del negocio y
+  - los tipos de operación.
+
+  - **Aplicación**: genera el plan de operaciones 
+  - concurrentes y controla el flujo de ejecución.
+
+  - **Infraestructura**: ofrece dos implementaciones 
+  - de banco, una sin protección y otra con `threading.Lock`.
+
+  - **Presentación**: entrega resultados por consola y, 
+  - cuando está disponible, por una interfaz gráfica en Tkinter.
+
+- El objetivo principal es comparar dos escenarios 
+-con el mismo conjunto de operaciones:
+  - `BancoSinProteccion` deja la cuenta expuesta a condiciones
+  -  de carrera.
+  - `BancoConProteccion` protege la sección 
+  -  crítica con un mutex para mantener la consistencia.
+
+- El proceso de ejecución genera indicadores y métricas clave:
+  - saldo inicial
+  - saldo final real
+  - saldo esperado desde las operaciones exitosas
+  - número de operaciones exitosas y rechazadas
+  - diferencia entre saldo real y esperado
+
+- Esta separación entre lógica y presentación facilita entender 
+- el código, detectar errores de sincronización y permite 
+- probar la lógica del negocio sin depender directamente de la UI.

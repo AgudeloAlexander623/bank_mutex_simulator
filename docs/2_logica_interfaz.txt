@@ -1,1 +1,17 @@
-La GUI inicia la simulacion en background, bloquea el boton, actualiza estado/tarjetas y vuelca el reporte sin congelarse.
+La GUI se ejecuta en Tkinter y separa claramente la lógica de simulación de la presentación.
+
+- El botón de inicio queda bloqueado mientras la simulación corre para evitar 
+- múltiples ejecuciones simultáneas.
+
+- La ejecución de la simulación se realiza en un hilo 
+- secundario para que la ventana no se congele 
+- durante el procesamiento.
+
+- La interfaz actualiza indicadores de 
+- estado y tarjetas de resultados a medida 
+- que la simulación avanza.
+
+- Al final, se vuelca el reporte completo del historial y
+- los totales sin perder capacidad de respuesta.
+
+Esta implementación refuerza la idea de mantener la capa visual independiente de la lógica de negocio y de usar concurrencia de manera segura en la presentación.
