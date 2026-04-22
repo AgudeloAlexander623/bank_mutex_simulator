@@ -14,4 +14,6 @@ La GUI se ejecuta en Tkinter y separa claramente la lógica de simulación de la
 - Al final, se vuelca el reporte completo del historial y
 - los totales sin perder capacidad de respuesta.
 
-Esta implementación refuerza la idea de mantener la capa visual independiente de la lógica de negocio y de usar concurrencia de manera segura en la presentación.
+Esta implementación refuerza la idea de mantener la capa visual
+independiente de la lógica de negocio y de usar 
+concurrencia de manera segura en la presentación.

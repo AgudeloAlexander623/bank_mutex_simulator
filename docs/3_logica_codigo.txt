@@ -1,4 +1,5 @@
-Este documento describe la estructura del código en `main.py`, cómo se organizan las capas y cómo se evidencia el comportamiento de la concurrencia con y sin protección.
+Este documento describe la estructura del código en `main.py`, cómo se organizan 
+las capas y cómo se evidencia el comportamiento de la concurrencia con y sin protección.
 
 - El proyecto usa una arquitectura en capas claramente diferenciada:
   - **Dominio**: define las entidades del negocio y
